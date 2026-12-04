@@ -1,0 +1,481 @@
+brand,model,storage_gb,age_months,physical_condition,screen_condition,functional_status,resale_price_inr,data_source
+Apple,iPhone 13,128,5,Good,Minor Scratches,Fully Functional,42500,synthetic
+Apple,iPhone 13,256,38,Poor,Minor Scratches,Minor Issues,13100,synthetic
+Apple,iPhone 14,128,41,Good,Cracked,Fully Functional,18100,synthetic
+Apple,iPhone 14,256,22,Good,No Damage,Fully Functional,42000,synthetic
+Apple,iPhone 15,128,42,Good,Minor Scratches,Fully Functional,27500,synthetic
+Apple,iPhone 15,256,40,Fair,Minor Scratches,Fully Functional,27700,synthetic
+Samsung,Galaxy S22,128,24,Like New,Minor Scratches,Minor Issues,16300,synthetic
+Samsung,Galaxy S22,256,3,Good,No Damage,Fully Functional,54700,synthetic
+Samsung,Galaxy S23,128,23,Good,No Damage,Fully Functional,25700,synthetic
+Samsung,Galaxy S23,256,7,Fair,Minor Scratches,Fully Functional,38800,synthetic
+Samsung,Galaxy S24,128,16,Good,No Damage,Fully Functional,37100,synthetic
+Samsung,Galaxy S24,256,29,Like New,No Damage,Minor Issues,25100,synthetic
+OnePlus,OnePlus 11,128,23,Fair,No Damage,Fully Functional,14300,synthetic
+OnePlus,OnePlus 11,256,34,Like New,Minor Scratches,Fully Functional,10700,synthetic
+OnePlus,OnePlus 12,128,3,Good,Minor Scratches,Fully Functional,43400,synthetic
+OnePlus,OnePlus 12,256,28,Like New,No Damage,Fully Functional,22200,synthetic
+Apple,iPhone 13,128,48,Like New,No Damage,Fully Functional,17300,synthetic
+Apple,iPhone 13,256,41,Fair,Minor Scratches,Minor Issues,14900,synthetic
+Apple,iPhone 14,128,20,Fair,No Damage,Fully Functional,34900,synthetic
+Apple,iPhone 14,256,20,Fair,No Damage,Fully Functional,39600,synthetic
+Apple,iPhone 15,128,46,Fair,No Damage,Fully Functional,23400,synthetic
+Apple,iPhone 15,256,8,Good,No Damage,Fully Functional,59300,synthetic
+Samsung,Galaxy S22,128,17,Poor,Minor Scratches,Fully Functional,18400,synthetic
+Samsung,Galaxy S22,256,47,Fair,Minor Scratches,Fully Functional,5800,synthetic
+Samsung,Galaxy S23,128,4,Poor,No Damage,Fully Functional,37500,synthetic
+Samsung,Galaxy S23,256,5,Good,No Damage,Minor Issues,44300,synthetic
+Samsung,Galaxy S24,128,18,Good,Minor Scratches,Fully Functional,31800,synthetic
+Samsung,Galaxy S24,256,26,Like New,No Damage,Fully Functional,33200,synthetic
+OnePlus,OnePlus 11,128,10,Like New,No Damage,Fully Functional,31400,synthetic
+OnePlus,OnePlus 11,256,16,Poor,Minor Scratches,Fully Functional,16500,synthetic
+OnePlus,OnePlus 12,128,11,Poor,No Damage,Minor Issues,21600,synthetic
+OnePlus,OnePlus 12,256,1,Good,No Damage,Major Issues,30200,synthetic
+Apple,iPhone 13,128,27,Good,No Damage,Fully Functional,26800,synthetic
+Apple,iPhone 13,256,23,Like New,Minor Scratches,Minor Issues,29300,synthetic
+Apple,iPhone 14,128,15,Like New,Minor Scratches,Fully Functional,45700,synthetic
+Apple,iPhone 14,256,27,Fair,Minor Scratches,Fully Functional,30700,synthetic
+Apple,iPhone 15,128,47,Like New,Minor Scratches,Fully Functional,26100,synthetic
+Apple,iPhone 15,256,12,Fair,No Damage,Major Issues,28300,synthetic
+Samsung,Galaxy S22,128,30,Good,Cracked,Fully Functional,10400,synthetic
+Samsung,Galaxy S22,256,25,Good,Cracked,Minor Issues,10900,synthetic
+Samsung,Galaxy S23,128,41,Fair,No Damage,Fully Functional,11400,synthetic
+Samsung,Galaxy S23,256,43,Fair,No Damage,Fully Functional,11700,synthetic
+Samsung,Galaxy S24,128,14,Poor,No Damage,Fully Functional,29600,synthetic
+Samsung,Galaxy S24,256,10,Like New,No Damage,Fully Functional,50300,synthetic
+OnePlus,OnePlus 11,128,14,Fair,Cracked,Fully Functional,15200,synthetic
+OnePlus,OnePlus 11,256,15,Like New,No Damage,Fully Functional,28300,synthetic
+OnePlus,OnePlus 12,128,35,Good,Minor Scratches,Fully Functional,13200,synthetic
+OnePlus,OnePlus 12,256,5,Fair,Minor Scratches,Minor Issues,31500,synthetic
+Apple,iPhone 13,128,21,Poor,No Damage,Fully Functional,23700,synthetic
+Apple,iPhone 13,256,6,Fair,Cracked,Fully Functional,33100,synthetic
+Apple,iPhone 14,128,24,Good,Minor Scratches,Fully Functional,33700,synthetic
+Apple,iPhone 14,256,2,Good,Cracked,Fully Functional,48900,synthetic
+Apple,iPhone 15,128,36,Good,Minor Scratches,Fully Functional,30700,synthetic
+Apple,iPhone 15,256,39,Fair,Minor Scratches,Fully Functional,27800,synthetic
+Samsung,Galaxy S22,128,37,Fair,Minor Scratches,Fully Functional,8500,synthetic
+Samsung,Galaxy S22,256,30,Good,Cracked,Fully Functional,11700,synthetic
+Samsung,Galaxy S23,128,13,Fair,Minor Scratches,Fully Functional,28700,synthetic
+Samsung,Galaxy S23,256,12,Good,No Damage,Minor Issues,33200,synthetic
+Samsung,Galaxy S24,128,34,Poor,No Damage,Fully Functional,15600,synthetic
+Samsung,Galaxy S24,256,6,Like New,No Damage,Fully Functional,58600,synthetic
+OnePlus,OnePlus 11,128,40,Good,Minor Scratches,Fully Functional,7200,synthetic
+OnePlus,OnePlus 11,256,3,Good,Cracked,Minor Issues,23300,synthetic
+OnePlus,OnePlus 12,128,18,Like New,No Damage,Fully Functional,29900,synthetic
+OnePlus,OnePlus 12,256,7,Like New,No Damage,Fully Functional,46000,synthetic
+Apple,iPhone 13,128,5,Like New,Cracked,Fully Functional,38700,synthetic
+Apple,iPhone 13,256,41,Poor,Cracked,Minor Issues,8500,synthetic
+Apple,iPhone 14,128,31,Fair,No Damage,Fully Functional,27500,synthetic
+Apple,iPhone 14,256,31,Fair,No Damage,Fully Functional,30900,synthetic
+Apple,iPhone 15,128,12,Like New,No Damage,Fully Functional,58000,synthetic
+Apple,iPhone 15,256,13,Good,No Damage,Fully Functional,55800,synthetic
+Samsung,Galaxy S22,128,9,Good,Cracked,Minor Issues,21500,synthetic
+Samsung,Galaxy S22,256,33,Good,No Damage,Minor Issues,11600,synthetic
+Samsung,Galaxy S23,128,10,Good,Minor Scratches,Fully Functional,38600,synthetic
+Samsung,Galaxy S23,256,39,Like New,Minor Scratches,Minor Issues,12600,synthetic
+Samsung,Galaxy S24,128,35,Like New,Minor Scratches,Fully Functional,20400,synthetic
+Samsung,Galaxy S24,256,23,Like New,Cracked,Minor Issues,19600,synthetic
+OnePlus,OnePlus 11,128,22,Fair,Cracked,Fully Functional,10400,synthetic
+OnePlus,OnePlus 11,256,38,Like New,Minor Scratches,Fully Functional,9600,synthetic
+OnePlus,OnePlus 12,128,1,Good,No Damage,Minor Issues,43600,synthetic
+OnePlus,OnePlus 12,256,21,Good,Minor Scratches,Major Issues,13600,synthetic
+Apple,iPhone 13,128,38,Like New,Minor Scratches,Fully Functional,20400,synthetic
+Apple,iPhone 13,256,6,Fair,No Damage,Minor Issues,40100,synthetic
+Apple,iPhone 14,128,31,Good,No Damage,Fully Functional,31400,synthetic
+Apple,iPhone 14,256,13,Poor,No Damage,Fully Functional,39800,synthetic
+Apple,iPhone 15,128,9,Poor,Minor Scratches,Fully Functional,35700,synthetic
+Apple,iPhone 15,256,27,Poor,Minor Scratches,Major Issues,16300,synthetic
+Samsung,Galaxy S22,128,14,Good,No Damage,Fully Functional,30300,synthetic
+Samsung,Galaxy S22,256,41,Like New,No Damage,Minor Issues,8500,synthetic
+Samsung,Galaxy S23,128,47,Good,No Damage,Minor Issues,8700,synthetic
+Samsung,Galaxy S23,256,23,Like New,Cracked,Minor Issues,15700,synthetic
+Samsung,Galaxy S24,128,29,Like New,Cracked,Fully Functional,19600,synthetic
+Samsung,Galaxy S24,256,31,Like New,Cracked,Fully Functional,19300,synthetic
+OnePlus,OnePlus 11,128,22,Fair,No Damage,Minor Issues,12800,synthetic
+OnePlus,OnePlus 11,256,7,Like New,No Damage,Fully Functional,37700,synthetic
+OnePlus,OnePlus 12,128,36,Like New,Minor Scratches,Fully Functional,14600,synthetic
+OnePlus,OnePlus 12,256,29,Poor,Minor Scratches,Fully Functional,13500,synthetic
+Apple,iPhone 13,128,22,Like New,No Damage,Fully Functional,35300,synthetic
+Apple,iPhone 13,256,2,Good,Minor Scratches,Fully Functional,55000,synthetic
+Apple,iPhone 14,128,3,Good,Minor Scratches,Major Issues,29400,synthetic
+Apple,iPhone 14,256,10,Like New,Minor Scratches,Fully Functional,57100,synthetic
+Apple,iPhone 15,128,23,Like New,No Damage,Fully Functional,44100,synthetic
+Apple,iPhone 15,256,35,Good,Minor Scratches,Fully Functional,34400,synthetic
+Samsung,Galaxy S22,128,22,Poor,No Damage,Fully Functional,15900,synthetic
+Samsung,Galaxy S22,256,7,Good,Cracked,Fully Functional,31400,synthetic
+Samsung,Galaxy S23,128,34,Good,No Damage,Fully Functional,16800,synthetic
+Samsung,Galaxy S23,256,20,Good,No Damage,Fully Functional,30100,synthetic
+Samsung,Galaxy S24,128,35,Good,No Damage,Fully Functional,20400,synthetic
+Samsung,Galaxy S24,256,15,Like New,No Damage,Fully Functional,45800,synthetic
+OnePlus,OnePlus 11,128,5,Good,Minor Scratches,Fully Functional,33500,synthetic
+OnePlus,OnePlus 11,256,28,Good,Minor Scratches,Fully Functional,12800,synthetic
+OnePlus,OnePlus 12,128,20,Good,No Damage,Minor Issues,21100,synthetic
+OnePlus,OnePlus 12,256,23,Poor,No Damage,Fully Functional,17300,synthetic
+Apple,iPhone 13,128,12,Fair,No Damage,Fully Functional,36100,synthetic
+Apple,iPhone 13,256,16,Fair,No Damage,Fully Functional,37000,synthetic
+Apple,iPhone 14,128,24,Good,Minor Scratches,Fully Functional,31900,synthetic
+Apple,iPhone 14,256,9,Fair,No Damage,Fully Functional,50000,synthetic
+Apple,iPhone 15,128,33,Good,Cracked,Major Issues,12400,synthetic
+Apple,iPhone 15,256,6,Good,Minor Scratches,Fully Functional,58100,synthetic
+Samsung,Galaxy S22,128,45,Like New,No Damage,Fully Functional,8400,synthetic
+Samsung,Galaxy S22,256,31,Like New,Minor Scratches,Major Issues,8200,synthetic
+Samsung,Galaxy S23,128,10,Poor,No Damage,Fully Functional,29400,synthetic
+Samsung,Galaxy S23,256,41,Like New,Minor Scratches,Fully Functional,14500,synthetic
+Samsung,Galaxy S24,128,34,Like New,Cracked,Fully Functional,16200,synthetic
+Samsung,Galaxy S24,256,6,Good,No Damage,Fully Functional,49800,synthetic
+OnePlus,OnePlus 11,128,1,Good,Minor Scratches,Fully Functional,40900,synthetic
+OnePlus,OnePlus 11,256,5,Fair,Minor Scratches,Fully Functional,31100,synthetic
+OnePlus,OnePlus 12,128,27,Good,Minor Scratches,Fully Functional,18100,synthetic
+OnePlus,OnePlus 12,256,20,Fair,No Damage,Minor Issues,19600,synthetic
+Apple,iPhone 13,128,6,Good,No Damage,Fully Functional,46200,synthetic
+Apple,iPhone 13,256,41,Good,Cracked,Fully Functional,15000,synthetic
+Apple,iPhone 14,128,1,Like New,No Damage,Major Issues,39900,synthetic
+Apple,iPhone 14,256,17,Good,Minor Scratches,Fully Functional,44700,synthetic
+Apple,iPhone 15,128,9,Good,Cracked,Fully Functional,39200,synthetic
+Apple,iPhone 15,256,34,Fair,Cracked,Minor Issues,17300,synthetic
+Samsung,Galaxy S22,128,30,Fair,No Damage,Minor Issues,10600,synthetic
+Samsung,Galaxy S22,256,38,Good,Minor Scratches,Major Issues,5400,synthetic
+Samsung,Galaxy S23,128,8,Fair,Minor Scratches,Fully Functional,34200,synthetic
+Samsung,Galaxy S23,256,14,Like New,Minor Scratches,Fully Functional,38800,synthetic
+Samsung,Galaxy S24,128,31,Poor,No Damage,Minor Issues,14900,synthetic
+Samsung,Galaxy S24,256,17,Good,Minor Scratches,Major Issues,20100,synthetic
+OnePlus,OnePlus 11,128,12,Good,No Damage,Fully Functional,26800,synthetic
+OnePlus,OnePlus 11,256,2,Fair,Minor Scratches,Minor Issues,30600,synthetic
+OnePlus,OnePlus 12,128,15,Like New,No Damage,Fully Functional,32600,synthetic
+OnePlus,OnePlus 12,256,29,Like New,No Damage,Fully Functional,21800,synthetic
+Apple,iPhone 13,128,37,Fair,Minor Scratches,Fully Functional,15900,synthetic
+Apple,iPhone 13,256,20,Good,Minor Scratches,Fully Functional,32800,synthetic
+Apple,iPhone 14,128,22,Good,Cracked,Fully Functional,27500,synthetic
+Apple,iPhone 14,256,20,Good,Minor Scratches,Minor Issues,36600,synthetic
+Apple,iPhone 15,128,31,Good,No Damage,Fully Functional,34000,synthetic
+Apple,iPhone 15,256,15,Good,Cracked,Fully Functional,38100,synthetic
+Samsung,Galaxy S22,128,5,Like New,No Damage,Fully Functional,49500,synthetic
+Samsung,Galaxy S22,256,18,Good,No Damage,Fully Functional,25800,synthetic
+Samsung,Galaxy S23,128,47,Good,No Damage,Minor Issues,8300,synthetic
+Samsung,Galaxy S23,256,37,Good,Cracked,Fully Functional,10600,synthetic
+Samsung,Galaxy S24,128,8,Good,No Damage,Fully Functional,47800,synthetic
+Samsung,Galaxy S24,256,22,Like New,Cracked,Fully Functional,26000,synthetic
+OnePlus,OnePlus 11,128,13,Fair,No Damage,Fully Functional,23100,synthetic
+OnePlus,OnePlus 11,256,39,Fair,Minor Scratches,Minor Issues,5900,synthetic
+OnePlus,OnePlus 12,128,17,Good,No Damage,Fully Functional,27700,synthetic
+OnePlus,OnePlus 12,256,7,Good,No Damage,Fully Functional,40700,synthetic
+Samsung,Galaxy S24,128,11,Good,No Damage,Fully Functional,42600,synthetic
+Apple,iPhone 13,256,16,Like New,No Damage,Fully Functional,46900,synthetic
+OnePlus,OnePlus 12,256,17,Good,No Damage,Fully Functional,30100,synthetic
+Apple,iPhone 14,128,6,Fair,No Damage,Fully Functional,47000,synthetic
+Apple,iPhone 13,128,20,Fair,Minor Scratches,Fully Functional,27200,synthetic
+Samsung,Galaxy S22,256,12,Good,Minor Scratches,Fully Functional,32800,synthetic
+Apple,iPhone 14,256,24,Good,Minor Scratches,Fully Functional,38300,synthetic
+Apple,iPhone 13,128,7,Poor,No Damage,Fully Functional,34100,synthetic
+Apple,iPhone 14,128,34,Good,Minor Scratches,Fully Functional,25500,synthetic
+Samsung,Galaxy S23,128,1,Fair,Minor Scratches,Fully Functional,47400,synthetic
+OnePlus,OnePlus 12,256,11,Poor,No Damage,Fully Functional,28300,synthetic
+Apple,iPhone 15,128,18,Fair,No Damage,Minor Issues,33800,synthetic
+Apple,iPhone 15,128,25,Good,No Damage,Fully Functional,38000,synthetic
+Samsung,Galaxy S22,128,1,Like New,Minor Scratches,Fully Functional,60300,synthetic
+OnePlus,OnePlus 11,128,6,Good,No Damage,Fully Functional,33700,synthetic
+OnePlus,OnePlus 12,128,7,Good,Cracked,Fully Functional,28400,synthetic
+Samsung,Galaxy S23,256,28,Like New,Cracked,Minor Issues,13100,synthetic
+Samsung,Galaxy S23,128,30,Good,No Damage,Fully Functional,19700,synthetic
+Apple,iPhone 15,256,47,Like New,Minor Scratches,Fully Functional,30800,synthetic
+OnePlus,OnePlus 11,256,13,Good,Minor Scratches,Fully Functional,25700,synthetic
+Samsung,Galaxy S23,256,37,Fair,Cracked,Fully Functional,10000,synthetic
+Samsung,Galaxy S23,256,1,Fair,No Damage,Fully Functional,54600,synthetic
+OnePlus,OnePlus 11,256,32,Fair,No Damage,Major Issues,5800,synthetic
+Samsung,Galaxy S22,256,10,Fair,Cracked,Fully Functional,22900,synthetic
+OnePlus,OnePlus 12,256,24,Good,No Damage,Minor Issues,18400,synthetic
+OnePlus,OnePlus 12,256,29,Good,No Damage,Minor Issues,16100,synthetic
+OnePlus,OnePlus 11,256,25,Like New,Minor Scratches,Fully Functional,17300,synthetic
+Apple,iPhone 13,256,19,Fair,Cracked,Fully Functional,24200,synthetic
+Apple,iPhone 15,256,28,Good,Minor Scratches,Major Issues,21500,synthetic
+Samsung,Galaxy S23,128,10,Good,No Damage,Fully Functional,41300,synthetic
+Apple,iPhone 15,256,3,Poor,No Damage,Fully Functional,48700,synthetic
+Apple,iPhone 15,256,43,Good,No Damage,Fully Functional,31700,synthetic
+Apple,iPhone 13,128,22,Like New,No Damage,Major Issues,19200,synthetic
+Apple,iPhone 15,256,24,Like New,No Damage,Fully Functional,49900,synthetic
+Apple,iPhone 15,256,38,Poor,Cracked,Major Issues,8900,synthetic
+OnePlus,OnePlus 12,128,5,Good,Minor Scratches,Fully Functional,37900,synthetic
+Samsung,Galaxy S24,256,15,Like New,No Damage,Fully Functional,45700,synthetic
+Samsung,Galaxy S23,128,29,Fair,No Damage,Fully Functional,17900,synthetic
+Apple,iPhone 13,256,2,Like New,Cracked,Fully Functional,48200,synthetic
+OnePlus,OnePlus 11,256,5,Good,Minor Scratches,Fully Functional,36600,synthetic
+Apple,iPhone 13,128,9,Fair,Minor Scratches,Minor Issues,29000,synthetic
+Apple,iPhone 14,256,26,Good,No Damage,Fully Functional,38400,synthetic
+Apple,iPhone 13,256,1,Good,No Damage,Fully Functional,64400,synthetic
+OnePlus,OnePlus 11,256,21,Like New,No Damage,Major Issues,12300,synthetic
+OnePlus,OnePlus 11,256,8,Good,No Damage,Fully Functional,35300,synthetic
+Apple,iPhone 14,128,6,Poor,No Damage,Fully Functional,41200,synthetic
+OnePlus,OnePlus 12,128,20,Like New,Cracked,Minor Issues,13500,synthetic
+Samsung,Galaxy S23,128,23,Like New,Cracked,Fully Functional,19300,synthetic
+OnePlus,OnePlus 12,128,3,Good,Minor Scratches,Minor Issues,37200,synthetic
+OnePlus,OnePlus 11,128,45,Good,Minor Scratches,Fully Functional,5500,synthetic
+Apple,iPhone 15,128,43,Good,No Damage,Fully Functional,28400,synthetic
+Apple,iPhone 13,128,19,Poor,No Damage,Minor Issues,21000,synthetic
+Apple,iPhone 15,256,32,Good,Cracked,Fully Functional,28000,synthetic
+Samsung,Galaxy S23,128,33,Fair,No Damage,Fully Functional,15400,synthetic
+Samsung,Galaxy S24,256,10,Good,Minor Scratches,Fully Functional,44900,synthetic
+OnePlus,OnePlus 12,256,14,Fair,No Damage,Fully Functional,30000,synthetic
+Samsung,Galaxy S23,256,35,Good,Minor Scratches,Fully Functional,15700,synthetic
+OnePlus,OnePlus 12,128,16,Like New,No Damage,Fully Functional,31500,synthetic
+Samsung,Galaxy S24,256,11,Good,No Damage,Minor Issues,36800,synthetic
+Apple,iPhone 13,256,12,Fair,No Damage,Fully Functional,40300,synthetic
+Apple,iPhone 15,128,14,Poor,No Damage,Fully Functional,33500,synthetic
+Samsung,Galaxy S24,256,35,Good,No Damage,Fully Functional,23000,synthetic
+Samsung,Galaxy S24,256,19,Fair,No Damage,Fully Functional,31700,synthetic
+Samsung,Galaxy S22,256,30,Good,Cracked,Minor Issues,8200,synthetic
+OnePlus,OnePlus 11,256,34,Good,No Damage,Fully Functional,10900,synthetic
+Samsung,Galaxy S22,256,45,Fair,Cracked,Minor Issues,4500,synthetic
+Apple,iPhone 14,256,6,Good,No Damage,Fully Functional,62700,synthetic
+Samsung,Galaxy S22,128,13,Good,No Damage,Fully Functional,31700,synthetic
+Apple,iPhone 15,256,28,Like New,No Damage,Minor Issues,40400,synthetic
+Apple,iPhone 14,128,7,Fair,No Damage,Fully Functional,45500,synthetic
+Apple,iPhone 15,128,46,Good,Minor Scratches,Major Issues,14400,synthetic
+Apple,iPhone 14,256,4,Like New,Minor Scratches,Fully Functional,65800,synthetic
+Apple,iPhone 14,256,22,Fair,No Damage,Fully Functional,37300,synthetic
+Apple,iPhone 13,128,25,Fair,Minor Scratches,Major Issues,13400,synthetic
+Apple,iPhone 13,128,33,Poor,No Damage,Fully Functional,17200,synthetic
+Samsung,Galaxy S24,128,2,Fair,No Damage,Minor Issues,41300,synthetic
+OnePlus,OnePlus 12,256,34,Good,Minor Scratches,Minor Issues,12300,synthetic
+Samsung,Galaxy S22,128,43,Like New,Cracked,Fully Functional,6300,synthetic
+Apple,iPhone 15,256,14,Like New,No Damage,Fully Functional,59900,synthetic
+Apple,iPhone 13,128,2,Good,Minor Scratches,Fully Functional,49700,synthetic
+Apple,iPhone 13,256,13,Good,Minor Scratches,Fully Functional,41200,synthetic
+OnePlus,OnePlus 11,256,36,Good,Minor Scratches,Fully Functional,9300,synthetic
+Samsung,Galaxy S24,128,12,Like New,No Damage,Minor Issues,39000,synthetic
+Apple,iPhone 15,256,5,Like New,No Damage,Minor Issues,60100,synthetic
+Samsung,Galaxy S24,256,31,Good,No Damage,Fully Functional,25200,synthetic
+Apple,iPhone 14,256,47,Fair,No Damage,Fully Functional,21200,synthetic
+OnePlus,OnePlus 12,128,10,Good,Minor Scratches,Minor Issues,29000,synthetic
+Samsung,Galaxy S24,128,1,Like New,Minor Scratches,Fully Functional,60100,synthetic
+Apple,iPhone 15,128,13,Fair,Minor Scratches,Fully Functional,40500,synthetic
+OnePlus,OnePlus 11,128,26,Good,Minor Scratches,Fully Functional,13400,synthetic
+Apple,iPhone 15,128,1,Fair,Minor Scratches,Fully Functional,51800,synthetic
+Apple,iPhone 14,128,23,Good,Cracked,Fully Functional,27800,synthetic
+Samsung,Galaxy S22,256,23,Fair,No Damage,Fully Functional,18200,synthetic
+Apple,iPhone 14,128,21,Like New,No Damage,Minor Issues,35500,synthetic
+Apple,iPhone 15,128,12,Good,No Damage,Fully Functional,50000,synthetic
+Apple,iPhone 13,256,43,Poor,No Damage,Fully Functional,14200,synthetic
+Samsung,Galaxy S22,256,20,Fair,Minor Scratches,Minor Issues,16900,synthetic
+Apple,iPhone 13,128,48,Like New,No Damage,Fully Functional,17000,synthetic
+Apple,iPhone 13,256,44,Like New,Cracked,Fully Functional,15600,synthetic
+OnePlus,OnePlus 11,256,20,Good,No Damage,Fully Functional,20700,synthetic
+OnePlus,OnePlus 12,128,29,Good,No Damage,Fully Functional,18600,synthetic
+OnePlus,OnePlus 11,256,31,Poor,Cracked,Fully Functional,6200,synthetic
+Apple,iPhone 15,128,47,Good,Minor Scratches,Fully Functional,23900,synthetic
+Samsung,Galaxy S23,256,17,Good,No Damage,Fully Functional,34500,synthetic
+OnePlus,OnePlus 12,128,32,Good,Minor Scratches,Fully Functional,14700,synthetic
+Apple,iPhone 14,256,45,Good,Minor Scratches,Fully Functional,24200,synthetic
+OnePlus,OnePlus 11,128,5,Good,No Damage,Fully Functional,37700,synthetic
+OnePlus,OnePlus 12,256,21,Like New,Minor Scratches,Minor Issues,21000,synthetic
+Apple,iPhone 14,128,22,Fair,No Damage,Minor Issues,29700,synthetic
+Apple,iPhone 13,256,28,Good,No Damage,Minor Issues,24100,synthetic
+Apple,iPhone 14,256,12,Poor,Minor Scratches,Fully Functional,35200,synthetic
+OnePlus,OnePlus 12,256,32,Good,No Damage,Minor Issues,15000,synthetic
+Apple,iPhone 14,256,31,Good,No Damage,Fully Functional,34700,synthetic
+OnePlus,OnePlus 12,128,5,Fair,Minor Scratches,Fully Functional,35300,synthetic
+Samsung,Galaxy S24,256,3,Good,No Damage,Fully Functional,56800,synthetic
+Apple,iPhone 13,256,33,Good,Minor Scratches,Fully Functional,25100,synthetic
+OnePlus,OnePlus 12,256,34,Like New,No Damage,Fully Functional,17500,synthetic
+Apple,iPhone 14,256,46,Good,Minor Scratches,Major Issues,13000,synthetic
+Samsung,Galaxy S23,256,48,Good,No Damage,Fully Functional,10700,synthetic
+OnePlus,OnePlus 11,128,26,Poor,Cracked,Fully Functional,7300,synthetic
+Samsung,Galaxy S23,128,26,Like New,Cracked,Minor Issues,13400,synthetic
+OnePlus,OnePlus 12,128,31,Like New,No Damage,Minor Issues,15400,synthetic
+Samsung,Galaxy S24,128,29,Like New,Cracked,Fully Functional,19400,synthetic
+Samsung,Galaxy S22,256,14,Poor,No Damage,Minor Issues,20100,synthetic
+Samsung,Galaxy S23,256,7,Fair,Cracked,Fully Functional,30700,synthetic
+OnePlus,OnePlus 12,128,20,Good,Cracked,Major Issues,9300,synthetic
+OnePlus,OnePlus 11,128,22,Good,No Damage,Fully Functional,17700,synthetic
+Samsung,Galaxy S22,256,4,Fair,No Damage,Major Issues,26000,synthetic
+Apple,iPhone 13,128,16,Like New,Cracked,Fully Functional,28300,synthetic
+Apple,iPhone 14,256,45,Poor,No Damage,Fully Functional,18400,synthetic
+OnePlus,OnePlus 12,128,6,Good,Cracked,Fully Functional,29500,synthetic
+Apple,iPhone 14,256,10,Fair,Minor Scratches,Minor Issues,39700,synthetic
+Apple,iPhone 14,128,6,Like New,No Damage,Major Issues,34000,synthetic
+Apple,iPhone 13,128,37,Good,No Damage,Fully Functional,21100,synthetic
+Apple,iPhone 14,256,8,Like New,Minor Scratches,Fully Functional,59500,synthetic
+Samsung,Galaxy S22,256,10,Like New,No Damage,Fully Functional,42500,synthetic
+OnePlus,OnePlus 12,128,10,Good,No Damage,Fully Functional,36300,synthetic
+OnePlus,OnePlus 12,256,22,Like New,Minor Scratches,Fully Functional,26900,synthetic
+Apple,iPhone 13,128,24,Good,No Damage,Minor Issues,24700,synthetic
+OnePlus,OnePlus 12,256,29,Good,Minor Scratches,Minor Issues,15200,synthetic
+Apple,iPhone 15,128,21,Fair,Cracked,Fully Functional,27000,synthetic
+Samsung,Galaxy S24,256,30,Good,Minor Scratches,Fully Functional,23000,synthetic
+Samsung,Galaxy S23,256,17,Like New,Minor Scratches,Minor Issues,28400,synthetic
+Apple,iPhone 14,256,14,Like New,Cracked,Fully Functional,42000,synthetic
+Samsung,Galaxy S22,128,16,Fair,Minor Scratches,Fully Functional,22200,synthetic
+Samsung,Galaxy S23,256,18,Good,No Damage,Fully Functional,31900,synthetic
+Samsung,Galaxy S22,128,34,Fair,No Damage,Fully Functional,10900,synthetic
+Samsung,Galaxy S23,256,36,Fair,No Damage,Minor Issues,12100,synthetic
+Apple,iPhone 15,128,9,Good,No Damage,Fully Functional,53500,synthetic
+Apple,iPhone 14,128,16,Good,No Damage,Fully Functional,44900,synthetic
+OnePlus,OnePlus 11,128,44,Fair,Cracked,Fully Functional,4500,synthetic
+Apple,iPhone 14,128,42,Poor,Minor Scratches,Minor Issues,13500,synthetic
+Samsung,Galaxy S23,256,18,Like New,No Damage,Fully Functional,36200,synthetic
+Samsung,Galaxy S22,128,20,Good,Minor Scratches,Minor Issues,18900,synthetic
+Samsung,Galaxy S24,128,8,Fair,Cracked,Minor Issues,21900,synthetic
+OnePlus,OnePlus 11,128,16,Good,No Damage,Fully Functional,22200,synthetic
+Samsung,Galaxy S22,128,48,Good,No Damage,Fully Functional,6400,synthetic
+Samsung,Galaxy S23,256,46,Good,Minor Scratches,Fully Functional,10300,synthetic
+Samsung,Galaxy S24,128,9,Good,Cracked,Fully Functional,31600,synthetic
+OnePlus,OnePlus 11,256,40,Like New,No Damage,Major Issues,5200,synthetic
+Apple,iPhone 13,128,48,Good,Minor Scratches,Minor Issues,12100,synthetic
+Samsung,Galaxy S22,256,41,Like New,No Damage,Fully Functional,9800,synthetic
+OnePlus,OnePlus 12,128,8,Good,Minor Scratches,Fully Functional,35400,synthetic
+Apple,iPhone 14,128,36,Good,No Damage,Fully Functional,27500,synthetic
+Samsung,Galaxy S22,128,36,Good,Minor Scratches,Major Issues,5900,synthetic
+OnePlus,OnePlus 11,256,20,Poor,No Damage,Minor Issues,12400,synthetic
+OnePlus,OnePlus 12,128,15,Like New,No Damage,Fully Functional,33400,synthetic
+Samsung,Galaxy S22,128,39,Poor,Minor Scratches,Fully Functional,6500,synthetic
+Apple,iPhone 13,128,14,Poor,No Damage,Fully Functional,26600,synthetic
+Apple,iPhone 14,256,20,Like New,No Damage,Fully Functional,50400,synthetic
+Apple,iPhone 14,128,19,Fair,Minor Scratches,Fully Functional,33400,synthetic
+OnePlus,OnePlus 12,256,32,Good,Minor Scratches,Minor Issues,13600,synthetic
+Apple,iPhone 13,256,8,Fair,No Damage,Minor Issues,37700,synthetic
+OnePlus,OnePlus 12,256,27,Fair,Minor Scratches,Fully Functional,17300,synthetic
+OnePlus,OnePlus 12,128,12,Good,Minor Scratches,Fully Functional,30200,synthetic
+Samsung,Galaxy S23,256,44,Good,Minor Scratches,Fully Functional,11300,synthetic
+OnePlus,OnePlus 11,128,17,Poor,Minor Scratches,Minor Issues,12700,synthetic
+OnePlus,OnePlus 11,128,17,Good,No Damage,Major Issues,11800,synthetic
+Samsung,Galaxy S23,128,30,Good,Minor Scratches,Fully Functional,17200,synthetic
+OnePlus,OnePlus 12,128,32,Good,Minor Scratches,Fully Functional,15400,synthetic
+Apple,iPhone 15,256,45,Like New,No Damage,Fully Functional,33400,synthetic
+OnePlus,OnePlus 11,256,24,Like New,No Damage,Minor Issues,15900,synthetic
+OnePlus,OnePlus 11,128,20,Like New,Minor Scratches,Fully Functional,18300,synthetic
+OnePlus,OnePlus 12,128,27,Fair,No Damage,Fully Functional,17000,synthetic
+OnePlus,OnePlus 11,128,39,Like New,Cracked,Fully Functional,6400,synthetic
+Apple,iPhone 14,128,36,Good,No Damage,Fully Functional,27900,synthetic
+Apple,iPhone 15,128,1,Fair,No Damage,Fully Functional,56300,synthetic
+OnePlus,OnePlus 12,128,36,Poor,Cracked,Fully Functional,7400,synthetic
+Apple,iPhone 15,128,7,Like New,No Damage,Major Issues,35100,synthetic
+Apple,iPhone 13,128,7,Fair,Minor Scratches,Minor Issues,31300,synthetic
+Samsung,Galaxy S22,256,15,Good,Minor Scratches,Fully Functional,29000,synthetic
+Samsung,Galaxy S24,128,17,Like New,Minor Scratches,Fully Functional,35900,synthetic
+OnePlus,OnePlus 11,128,39,Good,Minor Scratches,Minor Issues,6200,synthetic
+OnePlus,OnePlus 11,256,37,Good,No Damage,Fully Functional,9500,synthetic
+Apple,iPhone 13,128,48,Good,Minor Scratches,Fully Functional,15300,synthetic
+Samsung,Galaxy S23,128,30,Like New,Minor Scratches,Fully Functional,19400,synthetic
+Samsung,Galaxy S23,128,37,Good,No Damage,Fully Functional,14700,synthetic
+Samsung,Galaxy S22,256,36,Like New,Minor Scratches,Fully Functional,12000,synthetic
+OnePlus,OnePlus 12,128,20,Good,Cracked,Fully Functional,17900,synthetic
+Samsung,Galaxy S22,256,29,Fair,No Damage,Fully Functional,13500,synthetic
+Samsung,Galaxy S23,256,17,Good,Cracked,Fully Functional,24100,synthetic
+Samsung,Galaxy S22,128,11,Like New,No Damage,Fully Functional,38300,synthetic
+Samsung,Galaxy S23,256,35,Good,No Damage,Major Issues,9500,synthetic
+Apple,iPhone 13,128,31,Good,Minor Scratches,Fully Functional,22600,synthetic
+Apple,iPhone 14,128,12,Good,Minor Scratches,Minor Issues,35300,synthetic
+OnePlus,OnePlus 12,256,9,Good,No Damage,Fully Functional,39700,synthetic
+OnePlus,OnePlus 11,256,1,Good,Minor Scratches,Minor Issues,38300,synthetic
+OnePlus,OnePlus 12,128,8,Good,Minor Scratches,Fully Functional,36300,synthetic
+Apple,iPhone 14,256,22,Poor,Minor Scratches,Fully Functional,27900,synthetic
+OnePlus,OnePlus 12,256,20,Good,No Damage,Fully Functional,26900,synthetic
+Samsung,Galaxy S24,256,30,Good,No Damage,Fully Functional,25000,synthetic
+Apple,iPhone 15,256,22,Like New,Minor Scratches,Fully Functional,47300,synthetic
+OnePlus,OnePlus 12,128,5,Good,No Damage,Fully Functional,43500,synthetic
+Apple,iPhone 14,256,28,Like New,Minor Scratches,Fully Functional,36600,synthetic
+Apple,iPhone 14,128,33,Like New,Minor Scratches,Minor Issues,25400,synthetic
+Samsung,Galaxy S22,256,9,Poor,Minor Scratches,Fully Functional,27600,synthetic
+OnePlus,OnePlus 11,256,7,Good,Cracked,Fully Functional,26100,synthetic
+Samsung,Galaxy S24,256,18,Good,No Damage,Fully Functional,38400,synthetic
+Samsung,Galaxy S22,256,18,Good,Minor Scratches,Fully Functional,24900,synthetic
+Apple,iPhone 13,256,39,Fair,No Damage,Fully Functional,19400,synthetic
+Samsung,Galaxy S24,128,7,Like New,No Damage,Fully Functional,52400,synthetic
+Apple,iPhone 13,128,40,Poor,No Damage,Major Issues,7800,synthetic
+Apple,iPhone 15,256,25,Like New,Minor Scratches,Major Issues,25600,synthetic
+OnePlus,OnePlus 12,128,35,Good,No Damage,Minor Issues,12700,synthetic
+OnePlus,OnePlus 12,256,18,Good,No Damage,Minor Issues,23700,synthetic
+Samsung,Galaxy S22,256,36,Fair,No Damage,Fully Functional,10100,synthetic
+OnePlus,OnePlus 12,256,5,Good,No Damage,Fully Functional,45800,synthetic
+Samsung,Galaxy S24,256,34,Fair,No Damage,Minor Issues,17000,synthetic
+Apple,iPhone 14,256,38,Good,Cracked,Fully Functional,20500,synthetic
+Apple,iPhone 14,256,48,Like New,No Damage,Fully Functional,25500,synthetic
+Apple,iPhone 15,128,20,Fair,No Damage,Fully Functional,37700,synthetic
+Samsung,Galaxy S22,256,25,Fair,No Damage,Major Issues,9600,synthetic
+Apple,iPhone 14,128,17,Good,No Damage,Fully Functional,42100,synthetic
+OnePlus,OnePlus 12,128,2,Good,No Damage,Fully Functional,50500,synthetic
+Samsung,Galaxy S23,256,13,Like New,Minor Scratches,Fully Functional,40200,synthetic
+Apple,iPhone 15,256,6,Like New,No Damage,Fully Functional,70300,synthetic
+OnePlus,OnePlus 11,256,1,Good,Minor Scratches,Fully Functional,44900,synthetic
+Samsung,Galaxy S22,256,17,Good,No Damage,Minor Issues,24000,synthetic
+Apple,iPhone 15,128,48,Fair,No Damage,Minor Issues,19100,synthetic
+Samsung,Galaxy S23,128,45,Poor,No Damage,Fully Functional,8200,synthetic
+Samsung,Galaxy S23,128,39,Poor,No Damage,Fully Functional,10400,synthetic
+Apple,iPhone 15,256,16,Good,Cracked,Fully Functional,37500,synthetic
+Samsung,Galaxy S24,256,36,Good,No Damage,Fully Functional,22000,synthetic
+Apple,iPhone 15,256,25,Poor,No Damage,Fully Functional,31300,synthetic
+Apple,iPhone 14,128,7,Fair,No Damage,Fully Functional,48900,synthetic
+Apple,iPhone 15,128,9,Good,No Damage,Fully Functional,54500,synthetic
+Samsung,Galaxy S24,256,17,Fair,No Damage,Fully Functional,34100,synthetic
+Apple,iPhone 14,128,35,Good,No Damage,Minor Issues,24300,synthetic
+Apple,iPhone 15,128,3,Good,No Damage,Fully Functional,61600,synthetic
+OnePlus,OnePlus 12,256,9,Fair,No Damage,Minor Issues,29300,synthetic
+Apple,iPhone 14,256,8,Fair,Cracked,Fully Functional,37200,synthetic
+Samsung,Galaxy S24,128,19,Good,No Damage,Fully Functional,33700,synthetic
+Apple,iPhone 13,256,30,Like New,No Damage,Fully Functional,31400,synthetic
+Apple,iPhone 15,256,2,Good,No Damage,Fully Functional,71000,synthetic
+OnePlus,OnePlus 12,128,13,Like New,No Damage,Fully Functional,35600,synthetic
+Apple,iPhone 15,256,48,Poor,No Damage,Fully Functional,20800,synthetic
+Apple,iPhone 13,256,4,Fair,Cracked,Fully Functional,35600,synthetic
+OnePlus,OnePlus 11,256,39,Good,Cracked,Fully Functional,6500,synthetic
+Samsung,Galaxy S22,256,2,Good,No Damage,Minor Issues,47800,synthetic
+Apple,iPhone 13,256,29,Fair,No Damage,Fully Functional,26200,synthetic
+OnePlus,OnePlus 11,128,32,Good,No Damage,Fully Functional,11100,synthetic
+Samsung,Galaxy S22,128,13,Fair,No Damage,Fully Functional,28200,synthetic
+Apple,iPhone 13,128,23,Good,No Damage,Fully Functional,29900,synthetic
+Apple,iPhone 15,256,20,Fair,No Damage,Major Issues,23900,synthetic
+Samsung,Galaxy S22,256,28,Like New,No Damage,Fully Functional,18900,synthetic
+OnePlus,OnePlus 11,128,29,Good,Cracked,Fully Functional,9000,synthetic
+Samsung,Galaxy S22,256,13,Good,Minor Scratches,Fully Functional,31200,synthetic
+Apple,iPhone 13,128,13,Fair,No Damage,Major Issues,19500,synthetic
+Apple,iPhone 15,128,13,Good,Minor Scratches,Fully Functional,45100,synthetic
+Apple,iPhone 15,256,5,Poor,No Damage,Minor Issues,40100,synthetic
+OnePlus,OnePlus 11,256,45,Like New,Cracked,Major Issues,4500,synthetic
+Apple,iPhone 13,128,18,Good,No Damage,Fully Functional,34800,synthetic
+OnePlus,OnePlus 11,128,23,Like New,No Damage,Fully Functional,19000,synthetic
+Samsung,Galaxy S24,256,24,Like New,Cracked,Minor Issues,18300,synthetic
+Samsung,Galaxy S22,128,41,Good,No Damage,Fully Functional,8800,synthetic
+Apple,iPhone 15,128,18,Good,No Damage,Fully Functional,45100,synthetic
+Apple,iPhone 15,256,16,Good,No Damage,Minor Issues,44500,synthetic
+Samsung,Galaxy S22,128,29,Poor,No Damage,Minor Issues,9500,synthetic
+Apple,iPhone 15,128,35,Fair,Cracked,Fully Functional,21500,synthetic
+Samsung,Galaxy S22,128,27,Like New,Minor Scratches,Fully Functional,16900,synthetic
+OnePlus,OnePlus 11,256,29,Good,Minor Scratches,Minor Issues,10300,synthetic
+Samsung,Galaxy S24,128,2,Good,No Damage,Minor Issues,49000,synthetic
+Samsung,Galaxy S22,128,1,Good,Minor Scratches,Fully Functional,51200,synthetic
+Apple,iPhone 14,128,43,Fair,No Damage,Fully Functional,21400,synthetic
+Apple,iPhone 14,256,29,Good,No Damage,Fully Functional,35200,synthetic
+Samsung,Galaxy S23,256,3,Like New,Minor Scratches,Major Issues,32000,synthetic
+Apple,iPhone 14,128,12,Good,No Damage,Fully Functional,48400,synthetic
+Samsung,Galaxy S22,128,29,Fair,Cracked,Fully Functional,9700,synthetic
+Apple,iPhone 13,128,37,Good,No Damage,Minor Issues,16800,synthetic
+Apple,iPhone 15,256,45,Like New,No Damage,Fully Functional,34600,synthetic
+Apple,iPhone 15,128,20,Like New,No Damage,Fully Functional,45500,synthetic
+OnePlus,OnePlus 12,256,21,Good,Minor Scratches,Fully Functional,24300,synthetic
+Apple,iPhone 13,256,11,Good,Minor Scratches,Fully Functional,44100,synthetic
+OnePlus,OnePlus 11,256,4,Fair,No Damage,Minor Issues,31100,synthetic
+OnePlus,OnePlus 12,256,26,Like New,No Damage,Fully Functional,23400,synthetic
+OnePlus,OnePlus 11,256,12,Good,No Damage,Minor Issues,25500,synthetic
+Apple,iPhone 13,256,43,Like New,Minor Scratches,Fully Functional,21400,synthetic
+OnePlus,OnePlus 12,128,32,Fair,Minor Scratches,Fully Functional,13300,synthetic
+Apple,iPhone 13,128,17,Good,No Damage,Fully Functional,35400,synthetic
+Samsung,Galaxy S23,256,18,Like New,Cracked,Fully Functional,25400,synthetic
+Samsung,Galaxy S22,256,47,Like New,No Damage,Fully Functional,7800,synthetic
+OnePlus,OnePlus 11,128,37,Poor,No Damage,Minor Issues,5500,synthetic
+OnePlus,OnePlus 11,256,17,Good,No Damage,Fully Functional,22700,synthetic
+OnePlus,OnePlus 11,256,13,Like New,No Damage,Fully Functional,31000,synthetic
+Apple,iPhone 14,256,34,Fair,Minor Scratches,Fully Functional,26600,synthetic
+OnePlus,OnePlus 11,256,15,Good,Cracked,Fully Functional,17600,synthetic
+Samsung,Galaxy S22,128,10,Good,No Damage,Fully Functional,36300,synthetic
+Samsung,Galaxy S23,128,4,Poor,No Damage,Fully Functional,37000,synthetic
+OnePlus,OnePlus 11,128,8,Fair,No Damage,Fully Functional,27900,synthetic
+OnePlus,OnePlus 12,128,28,Fair,Minor Scratches,Fully Functional,15000,synthetic
+OnePlus,OnePlus 12,256,7,Good,Minor Scratches,Fully Functional,39600,synthetic
+OnePlus,OnePlus 12,128,36,Like New,No Damage,Fully Functional,15200,synthetic
+OnePlus,OnePlus 11,256,3,Good,Minor Scratches,Fully Functional,39100,synthetic
+Apple,iPhone 13,256,35,Good,Minor Scratches,Fully Functional,23600,synthetic
+Apple,iPhone 13,256,38,Good,No Damage,Minor Issues,19400,synthetic
+Apple,iPhone 13,128,5,Good,No Damage,Minor Issues,41900,synthetic
+Samsung,Galaxy S22,256,47,Good,No Damage,Minor Issues,5800,synthetic
+Samsung,Galaxy S23,128,25,Good,No Damage,Fully Functional,24100,synthetic
+Apple,iPhone 14,128,45,Good,No Damage,Fully Functional,23200,synthetic
+OnePlus,OnePlus 12,128,30,Good,Minor Scratches,Minor Issues,13200,synthetic
